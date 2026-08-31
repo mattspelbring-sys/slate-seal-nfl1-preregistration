@@ -1,0 +1,18 @@
+Slate Seal NFL-1 preregistration freeze (pre-training)
+
+Protocol: nfl1-receptions-residual-2026
+NFL1_PREREGISTRATION_SHA256:
+fc2c45cd2b13c359fdee875509d65972660c87b4742b73975a33af32516f006e
+
+Created UTC: 2026-08-31T01:40:42Z
+Canonical serialization: JSON {"files":[...]} sort_keys=True separators=(",", ":") then SHA-256 of UTF-8 bytes.
+
+Frozen NFL collection: 25e6ca1ce0d40219326821a9ca1b2c51af820e3a793e791aba77d03ea40d19ee
+PBP 2025: c6ecedd6d678cc37ed316b23ef84ee1ec6abb69c514bb11868a7ebd5a367df29
+Schedule: fe80d8510df979e957c0fa5dfe0a8592a0075860933d281b890a92c83b346d0c
+Environment lock: a2f79e4d10368d4e2cca3b8592607adac91bdb525a9d4c9485d3d318afb901de
+Mirror HEAD: 9b9d2db2fd5900889ff0371962a4d36932938565
+
+Training: NOT PERFORMED at timestamp.
+2026 outcomes: UNOPENED
++EV: NOT_JUSTIFIED
